@@ -1,0 +1,209 @@
+:root {
+    --primary-color: #00457e;
+    --secondary-color: #e7881f;
+    --tertiary-color: #ffff;
+}
+
+/* =================================== */
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+.title {
+    color: var(--secondary-color);
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: var(--primary-color);
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.hero {
+
+    padding: 60px 0;
+}
+@media screen and (max-width: 768px) {
+    .hero {
+        padding: 70px 0;
+    }
+    
+}
+/* ===================================== */
+.needs-validation {
+    background: var(--primary-color);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.form-label {
+    color: var(--tertiary-color);
+}
+
+.form-control {
+    font-family: "Playfair Display", serif;
+    border-radius: 0px;
+    border: 1px solid #ccc;
+}
+
+/* ========================================== */
+.get-tutor {
+    background: var(--secondary-color);
+    color: var(--tertiary-color);
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* ========================================= */
+
+.why-trust {
+    background: var(--primary-color);
+}
+
+.why-trust .trust-box {
+    border-radius: 12px;
+    background: #fff;
+    transition: all 0.3s ease-in-out;
+}
+
+.why-trust .trust-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.why-trust .trust-box h2 {
+    font-size: 36px;
+    color: var(--secondary-color);
+}
+
+.why-trust p {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.list-group-item {
+    background: var(--tertiary-color);
+    border-radius: 5px;
+    color: var(--primary-color);
+    padding: 4px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* ========================================= */
+
+.service-card {
+    border-radius: 12px;
+    background: var(--primary-color);
+    transition: all 0.3s ease-in-out;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.service-card img {
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+    border-radius: 10px 50px 10px 50px;
+}
+
+/* ============================================ */
+.why-choose {
+    background: #f8f9fa;
+}
+
+.why-img img {
+    transition: transform 0.4s ease-in-out;
+}
+
+.why-img:hover img {
+    transform: scale(1.05);
+}
+
+.why-choose ul li {
+    font-size: 16px;
+    color: #333;
+}
+
+/* ============================================= */
+.tutor .card {
+    border-left-color: 20px solid var(--primary-color) !important;
+    border-radius: 20px;
+    border: 0px;
+}
+
+.tutor .card img {
+    border-radius: 20px 20px 0 0;
+}
+
+/* ==================================================================== */
+
+.breadcrumb {
+    display: flex;
+    margin-top: 80px !important;
+    flex-wrap: wrap;
+    padding: 12px 20px;
+    margin: 0;
+    list-style: none;
+    background-color: var(--primary-color);
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.breadcrumb-item+.breadcrumb-item::before {
+    content: "›";
+    color: var(--tertiary-color);
+    padding: 0 8px;
+}
+
+.breadcrumb a {
+    text-decoration: none;
+    color: var(--tertiary-color);
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.breadcrumb a:hover {
+    color: var(--tertiary-color);
+    text-decoration: underline;
+}
+
+.breadcrumb-item.active {
+    color: var(--tertiary-color);
+    font-weight: 600;
+}
+
+/* ==================================================================== */
+.text-justify {
+    text-align: justify;
+}
+
+/* ================================================================ */
+.btn-whatsapp {
+    background-color: #25D366;
+    color: white;
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1DA851;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =============================================================== */
